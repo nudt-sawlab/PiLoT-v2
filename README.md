@@ -4,8 +4,6 @@ PiLoT-v2 根据无人机查询图像以及 DOM/DSM 地图估计相机位姿。�
 
 ![PiLoT-v2 pipeline overview](figures/pilot-v2-pipeline.png)
 
-图：无人机序列定位结果、方法性能对比及基于 DOM/DSM 的在线地理定位流程。
-
 ## 环境配置
 
 当前随项目提供的 LM 预编译扩展适用于 **Linux x86_64、CPython 3.9**。建议使用 NVIDIA GPU 和 CUDA 12.8 版 PyTorch：
